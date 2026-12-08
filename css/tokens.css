@@ -1,0 +1,129 @@
+/* Hallmark · genre: playful · macrostructure: Workbench (study app) · theme: Hum · enrichment: Tier B hand-built SVG · nav: N3 side-rail · footer: none (app)
+ * audience: NEET PG aspirants · use: finish anatomy in 30 focused hours · tone: playful, patient, picture-first
+ * pre-emit critique: P4 H4 E4 S5 R4 V4
+ */
+:root, .sheet {
+  /* paper + ink */
+  --color-paper: oklch(97% 0.012 95);
+  --color-paper-2: oklch(94% 0.016 95);
+  --color-paper-3: oklch(91% 0.02 95);
+  --color-card: oklch(99% 0.006 95);
+  --color-ink: oklch(20% 0.012 250);
+  --color-ink-2: oklch(38% 0.014 250);
+  --color-ink-3: oklch(52% 0.014 250);
+  --color-rule: oklch(86% 0.018 95);
+
+  /* accents: pear = primary action, cyan = links / explore, coral = the one loud moment */
+  --color-accent: oklch(86% 0.18 95);
+  --color-accent-deep: oklch(68% 0.16 88);
+  --color-accent-tint: oklch(94% 0.07 95);
+  --color-accent-2: oklch(66% 0.18 235);
+  --color-accent-2-deep: oklch(45% 0.15 242);
+  --color-accent-2-tint: oklch(94% 0.035 235);
+  --color-accent-3: oklch(68% 0.24 18);
+  --color-accent-3-deep: oklch(50% 0.2 20);
+  --color-accent-3-tint: oklch(94% 0.035 18);
+  --color-mint: oklch(80% 0.16 150);
+  --color-mint-deep: oklch(45% 0.13 152);
+  --color-mint-tint: oklch(94% 0.045 150);
+  --color-lavender: oklch(74% 0.16 305);
+  --color-lavender-deep: oklch(46% 0.16 305);
+  --color-lavender-tint: oklch(94% 0.035 305);
+  --color-focus: oklch(45% 0.2 262);
+  --color-shadow: oklch(20% 0.012 250 / 0.14);
+  --color-shadow-strong: oklch(20% 0.012 250 / 0.22);
+  --color-cast: oklch(76% 0.2 95 / 0.45);
+  --color-scrim: oklch(20% 0.012 250 / 0.6);
+  --color-on-accent: oklch(20% 0.012 250);
+  --color-dots: oklch(88% 0.02 95);
+
+  /* anatomy drawing palette (used only inside figures) */
+  --svg-line: oklch(30% 0.02 250);
+  --svg-soft: oklch(62% 0.015 250);
+  --svg-bone: oklch(93% 0.035 85);
+  --svg-bone-2: oklch(86% 0.05 80);
+  --svg-muscle: oklch(74% 0.12 22);
+  --svg-muscle-2: oklch(62% 0.15 22);
+  --svg-art: oklch(58% 0.22 25);
+  --svg-vein: oklch(52% 0.16 258);
+  --svg-nerve: oklch(80% 0.17 92);
+  --svg-nerve-deep: oklch(58% 0.14 85);
+  --svg-lymph: oklch(62% 0.15 150);
+  --svg-organ: oklch(84% 0.07 30);
+  --svg-skin: oklch(90% 0.04 60);
+  --svg-fat: oklch(93% 0.07 98);
+  --svg-csf: oklch(90% 0.05 220);
+  --svg-grey: oklch(84% 0.012 250);
+  --svg-white: oklch(98% 0.004 95);
+
+  /* type */
+  --font-display: "Plus Jakarta Sans", "Geist", ui-rounded, "Segoe UI", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", "Geist", ui-rounded, "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.375rem;
+  --text-xl: 1.75rem;
+  --text-2xl: clamp(1.9rem, 2.2vw + 1.2rem, 2.75rem);
+  --text-display: clamp(2.2rem, 3.6vw + 1.2rem, 4rem);
+  --text-counter: clamp(2.5rem, 4vw + 1rem, 4.25rem);
+
+  /* space (4pt) */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4.5rem;
+
+  --radius-card: 20px;
+  --radius-input: 12px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+  --rule-bold: 2px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.55, 0, 0.8, 0.3);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-press: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --dur-fast: 140ms;
+  --dur-mid: 220ms;
+  --dur-slow: 600ms;
+
+  --rail-w: 15.5rem;
+  --rail-w-mid: 5.25rem;
+  --measure: 46rem;
+}
+
+/* night study: only surfaces flip; drawings stay on a light sheet (.sheet re-declares the light set) */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-paper: oklch(19% 0.014 255);
+  --color-paper-2: oklch(22.5% 0.016 255);
+  --color-paper-3: oklch(28% 0.018 255);
+  --color-card: oklch(24.5% 0.016 255);
+  --color-ink: oklch(95% 0.01 95);
+  --color-ink-2: oklch(81% 0.012 95);
+  --color-ink-3: oklch(67% 0.012 95);
+  --color-rule: oklch(34% 0.018 255);
+  --color-accent-tint: oklch(33% 0.055 95);
+  --color-accent-2-deep: oklch(80% 0.11 235);
+  --color-accent-2-tint: oklch(30% 0.05 240);
+  --color-accent-3-deep: oklch(80% 0.12 18);
+  --color-accent-3-tint: oklch(30% 0.055 18);
+  --color-mint-deep: oklch(82% 0.13 152);
+  --color-mint-tint: oklch(30% 0.05 152);
+  --color-lavender-deep: oklch(82% 0.1 305);
+  --color-lavender-tint: oklch(31% 0.055 305);
+  --color-focus: oklch(82% 0.13 235);
+  --color-shadow: oklch(5% 0.01 250 / 0.5);
+  --color-shadow-strong: oklch(5% 0.01 250 / 0.65);
+  --color-cast: oklch(76% 0.2 95 / 0.18);
+  --color-scrim: oklch(5% 0.01 250 / 0.75);
+  --color-dots: oklch(30% 0.018 255);
+}
+.sheet { color: var(--color-ink); color-scheme: light; }
